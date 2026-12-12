@@ -1,0 +1,47 @@
+CUSTOMER SEGMENTATION MARKETING REPORT
+==================================================
+
+SEGMENT: Low-Spending Budget Customers
+----------------------------------------
+Cluster ID: 0
+Number of Customers: 65
+Average Age: 53.98
+Average Income: $47.71k
+Average Spending Score: 39.97
+
+Marketing Strategy:
+Promote budget-friendly products and seasonal discounts.
+
+SEGMENT: Premium Customers
+----------------------------------------
+Cluster ID: 1
+Number of Customers: 40
+Average Age: 32.88
+Average Income: $86.1k
+Average Spending Score: 81.53
+
+Marketing Strategy:
+Offer VIP memberships, exclusive products and premium rewards.
+
+SEGMENT: High-Spending Budget Customers
+----------------------------------------
+Cluster ID: 2
+Number of Customers: 57
+Average Age: 25.44
+Average Income: $40.0k
+Average Spending Score: 60.3
+
+Marketing Strategy:
+Provide affordable deals, discounts and loyalty rewards.
+
+SEGMENT: Careful High-Income Customers
+----------------------------------------
+Cluster ID: 3
+Number of Customers: 38
+Average Age: 39.37
+Average Income: $86.5k
+Average Spending Score: 19.58
+
+Marketing Strategy:
+Use personalized recommendations and quality-focused campaigns.
+

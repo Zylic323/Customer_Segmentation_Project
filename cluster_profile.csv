@@ -1,0 +1,5 @@
+Cluster,Age,Annual Income (k$),Spending Score (1-100),Number of Customers,Segment Name,Marketing Strategy
+0,53.98,47.71,39.97,65,Low-Spending Budget Customers,Promote budget-friendly products and seasonal discounts.
+1,32.88,86.1,81.53,40,Premium Customers,"Offer VIP memberships, exclusive products and premium rewards."
+2,25.44,40.0,60.3,57,High-Spending Budget Customers,"Provide affordable deals, discounts and loyalty rewards."
+3,39.37,86.5,19.58,38,Careful High-Income Customers,Use personalized recommendations and quality-focused campaigns.
